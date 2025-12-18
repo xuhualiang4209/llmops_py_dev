@@ -1,0 +1,6 @@
+test/*
+tmp/*
+storage/*
+.env
+.idea/*
+llm_ops/*
